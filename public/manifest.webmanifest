@@ -1,0 +1,12 @@
+{
+  "name": "BinBuddy Desa Mentari",
+  "short_name": "BinBuddy",
+  "description": "Book waste collection and cleaning services for Blocks 9 and 10.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f7f2",
+  "theme_color": "#166b51",
+  "icons": [
+    { "src": "/binbuddy-mark.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
