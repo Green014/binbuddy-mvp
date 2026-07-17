@@ -32,6 +32,31 @@ Demo state is stored in browser `localStorage`. Management can restore the seed 
 
 The production path is to replace `demoService` with a Supabase implementation and `demoProviderAdapter` with the approved provider integration. UI workflows and domain types do not need to change.
 
+## Accessibility
+
+The current release targets WCAG 2.2 AA fundamentals and includes:
+
+- Skip-to-content navigation and strong keyboard focus indicators
+- Semantic form groups, accessible validation, and live status announcements
+- Larger-text and high-contrast display preferences
+- Screen-reader-friendly request progress and controls
+- Proxy booking for another resident
+- Doorstep collection, item-moving help, and call-on-arrival options
+
+## Roll back
+
+The stable pre-accessibility release is preserved as Git tag `v0.1.0-mvp`.
+
+```powershell
+git switch --detach v0.1.0-mvp
+```
+
+To return to the latest release:
+
+```powershell
+git switch main
+```
+
 ## Quality checks
 
 ```powershell

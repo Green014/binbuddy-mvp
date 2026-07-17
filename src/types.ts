@@ -2,6 +2,7 @@ export type Role = 'resident' | 'manager' | 'crew'
 export type Locale = 'en' | 'ms'
 export type ServiceType = 'bulky' | 'household' | 'recycle' | 'cleaning'
 export type BookingStatus = 'pending' | 'confirmed' | 'assigned' | 'arrived' | 'in_progress' | 'completed' | 'cancelled'
+export type AssistanceNeed = 'doorstep' | 'move_items' | 'call_arrival'
 
 export interface Booking {
   id: string
@@ -21,6 +22,9 @@ export interface Booking {
   createdAt: string
   updatedAt: string
   completionNote?: string
+  bookedBy?: string
+  bookedFor?: 'self' | 'other'
+  assistanceNeeds?: AssistanceNeed[]
 }
 
 export interface NewBooking {
@@ -35,6 +39,9 @@ export interface NewBooking {
   quantity: string
   notes: string
   needsAssistance: boolean
+  bookedBy: string
+  bookedFor: 'self' | 'other'
+  assistanceNeeds: AssistanceNeed[]
 }
 
 export interface BinBuddyService {
